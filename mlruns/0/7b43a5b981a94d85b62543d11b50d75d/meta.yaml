@@ -1,0 +1,14 @@
+artifact_uri: file:///workspaces/bias_variance_project/mlruns/0/7b43a5b981a94d85b62543d11b50d75d/artifacts
+end_time: 1764419433992
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 7b43a5b981a94d85b62543d11b50d75d
+run_name: SVR_run
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1764419431910
+status: 3
+tags: []
+user_id: codespace

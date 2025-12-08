@@ -1,0 +1,14 @@
+artifact_uri: file:///workspaces/bias_variance_project/mlruns/0/1a02004482c14880b37cade47b7eaf66/artifacts
+end_time: 1764419431504
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 1a02004482c14880b37cade47b7eaf66
+run_name: KNN_run
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1764419429383
+status: 3
+tags: []
+user_id: codespace

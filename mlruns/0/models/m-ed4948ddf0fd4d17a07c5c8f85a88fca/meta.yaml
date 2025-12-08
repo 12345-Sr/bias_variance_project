@@ -1,0 +1,10 @@
+artifact_location: file:///workspaces/bias_variance_project/mlruns/0/models/m-ed4948ddf0fd4d17a07c5c8f85a88fca/artifacts
+creation_timestamp: 1764419415025
+experiment_id: '0'
+last_updated_timestamp: 1764419417232
+model_id: m-ed4948ddf0fd4d17a07c5c8f85a88fca
+model_type: null
+name: model
+source_run_id: b3261591944647d2a4ccb513a390c01c
+status: 2
+status_message: null

@@ -1,0 +1,14 @@
+artifact_uri: file:///workspaces/bias_variance_project/mlruns/0/df3ddebaef1640c3adf4da6b233bcf1e/artifacts
+end_time: 1764419274310
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: df3ddebaef1640c3adf4da6b233bcf1e
+run_name: GradientBoosting_run
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1764419272074
+status: 3
+tags: []
+user_id: codespace

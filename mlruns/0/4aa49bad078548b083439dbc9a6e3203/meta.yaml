@@ -1,0 +1,14 @@
+artifact_uri: file:///workspaces/bias_variance_project/mlruns/0/4aa49bad078548b083439dbc9a6e3203/artifacts
+end_time: 1764419412648
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 4aa49bad078548b083439dbc9a6e3203
+run_name: Ridge_run
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1764419410564
+status: 3
+tags: []
+user_id: codespace

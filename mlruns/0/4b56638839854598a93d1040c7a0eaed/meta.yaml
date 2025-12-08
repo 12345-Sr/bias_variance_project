@@ -1,0 +1,14 @@
+artifact_uri: file:///workspaces/bias_variance_project/mlruns/0/4b56638839854598a93d1040c7a0eaed/artifacts
+end_time: 1764419414873
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 4b56638839854598a93d1040c7a0eaed
+run_name: Lasso_run
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1764419412772
+status: 3
+tags: []
+user_id: codespace
