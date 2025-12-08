@@ -1,0 +1,14 @@
+artifact_uri: file:///workspaces/bias_variance_project/mlruns/0/bff0d776d80a4cd29a6422d069e15f2f/artifacts
+end_time: 1764422174906
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: bff0d776d80a4cd29a6422d069e15f2f
+run_name: RandomForest_run
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1764422172767
+status: 3
+tags: []
+user_id: codespace

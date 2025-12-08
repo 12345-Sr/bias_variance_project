@@ -1,0 +1,14 @@
+artifact_uri: file:///workspaces/bias_variance_project/mlruns/0/06f01be32aec4570904c7fa2fc3e0ba8/artifacts
+end_time: 1764422153360
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 06f01be32aec4570904c7fa2fc3e0ba8
+run_name: LinearRegression_run
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1764422145706
+status: 3
+tags: []
+user_id: codespace

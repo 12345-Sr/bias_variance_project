@@ -1,0 +1,22 @@
+artifact_path: file:///workspaces/bias_variance_project/mlruns/0/models/m-c59ed508325b439c899a63480efb49e8/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.12.1
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.7.2
+mlflow_version: 3.6.0
+model_id: m-c59ed508325b439c899a63480efb49e8
+model_size_bytes: 173366
+model_uuid: m-c59ed508325b439c899a63480efb49e8
+prompts: null
+run_id: 994060e0af0e4865ae059b6ff12e408a
+utc_time_created: '2025-11-29 13:16:27.497566'

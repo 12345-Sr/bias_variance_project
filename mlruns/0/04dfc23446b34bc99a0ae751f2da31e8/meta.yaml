@@ -1,0 +1,14 @@
+artifact_uri: file:///workspaces/bias_variance_project/mlruns/0/04dfc23446b34bc99a0ae751f2da31e8/artifacts
+end_time: 1764422156105
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 04dfc23446b34bc99a0ae751f2da31e8
+run_name: HistGradientBoosting_run
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1764422152528
+status: 3
+tags: []
+user_id: codespace
